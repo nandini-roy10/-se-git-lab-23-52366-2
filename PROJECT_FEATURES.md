@@ -1,0 +1,14 @@
+T-02: Email Verification
+
+
+
+\- Send a verification code or link to the user's registered email address.
+
+\- Allow the user to verify their email address using the code or link.
+
+\- Validate the submitted verification code or link.
+
+\- Confirm successful email verification.
+
+\- Activate the user's account after successful verification.
+
