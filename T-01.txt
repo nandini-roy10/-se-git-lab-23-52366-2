@@ -1,0 +1,10 @@
+Card ID: T-01
+
+User Story:
+
+As a Homeowner, I want to create a new property listing, so that I can advertise my available rental property to potential tenants.
+
+Acceptance Criteria:
+
+1. Property listing is successfully created.
+2. All required property information is displayed.
