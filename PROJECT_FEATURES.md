@@ -20,3 +20,15 @@ Project Title: Home Rental Management System
 
 6\. User Profile Management
 
+\## T-01 - Create Property Listing
+
+
+
+\- Homeowner can create a new property listing.
+
+\- Property information is displayed.
+
+\- Property listing can be advertised to potential tenants.
+
+
+
