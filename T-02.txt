@@ -1,0 +1,10 @@
+Card ID: T-02
+
+User Story:
+
+As a Homeowner, I want to edit my existing property listing, so that I can update property information whenever necessary.
+
+Acceptance Criteria:
+
+1. Updated property information is saved.
+2. Updated property information is displayed correctly.

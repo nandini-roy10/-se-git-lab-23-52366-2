@@ -32,3 +32,13 @@ Project Title: Home Rental Management System
 
 
 
+\## T-02 - Edit Property Listing
+
+
+
+\- Homeowner can edit existing property listings.
+
+\- Updated property information is saved.
+
+\- Updated property information is displayed correctly.
+

@@ -16,9 +16,11 @@
 
 
 
+\## T-02 Update
 
 
 
+\- Added T-02 user story documentation.
 
-
+\- Added edit property listing feature details.
 
